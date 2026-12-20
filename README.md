@@ -1,11 +1,7 @@
 ## Oie! Como vai você ? 👋
 
 Se você chegou aqui, significa que você veio pela curiosidade dar uma olhadinha nos meus projetos. O único problema é que eu estou mig
-## O que eu gosto de fazer por aqui ?
 
-Diferente de outros gays, eu não vou estar no site de paquera ou na balada mais próximo. Normalmente, eu fico em casa estudando, jogando online ou dou uma saída para ficar longe do computador. Eu passo aqui no github para atualizar os trabalhos que eu faço por fora e também os meus estudos de aplicação. 
-
-Antes, quando eu comecei a trabalhar, me perguntaram muito como eram os meus projetos e eu não tinha nenhum pra mostrar porque todos eles eram destinados a clientes específicos. Então, eu fazia aquela entrevista tecnica ao vivo dando o melhor de mim.
 
 <div style="display: inline_block"><br>
   <img alt="android" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/android/android-plain.svg">
