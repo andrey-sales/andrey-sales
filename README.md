@@ -1,6 +1,6 @@
 ## Oie! Como vai você ? 👋
 
-Se você chegou aqui, significa que você veio pela curiosidade dar uma olhadinha nos meus projetos. O único problema é que eu estou mig
+Se você chegou aqui, significa que você veio pela curiosidade dar uma olhadinha nos meus projetos.
 
 
 <div style="display: inline_block"><br>
