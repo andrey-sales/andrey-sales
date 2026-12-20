@@ -1,7 +1,6 @@
 ## Oie! Como vai você ? 👋
 
-Se você chegou aqui, significa que você veio pela curiosidade dar uma olhadinha nos meus projetos. O único problema é que eu estou migrando eles para esta nova conta. Então, não se preocupe. A maior parte dos projetos que estão aqui, estão privados por serem trabalhos destinados a algum cliente específico. 😄 
-
+Se você chegou aqui, significa que você veio pela curiosidade dar uma olhadinha nos meus projetos. O único problema é que eu estou mig
 ## O que eu gosto de fazer por aqui ?
 
 Diferente de outros gays, eu não vou estar no site de paquera ou na balada mais próximo. Normalmente, eu fico em casa estudando, jogando online ou dou uma saída para ficar longe do computador. Eu passo aqui no github para atualizar os trabalhos que eu faço por fora e também os meus estudos de aplicação. 
