@@ -1,4 +1,4 @@
-## Oie! Como vai você ? 👋👋
+## Oie, Feliz Ano Novo! Como vai você ? 👋👋
 
 Se você chegou aqui, significa que você veio pela curiosidade dar uma olhadinha nos meus projetos.
 
